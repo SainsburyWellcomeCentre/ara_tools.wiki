@@ -47,7 +47,7 @@ We will use this structure below to make some nice plots.
 >> aratools.projectAtlas.simplePlotter(projections(1))
 ```
 
-<img src="https://github.com/BaselLaserMouse/ara_tools/images/simpleProjection_Gray.jpg" />
+<img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/simpleProjection_Gray.jpg" />
 
 You can apply random colours to the areas using the second input argument:
 
