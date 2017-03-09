@@ -25,7 +25,7 @@ The function `aratools.projectAtlas.generate` does three things
 * Calculate the boundary for each area. 
 
 For details see `help aratools.projectAtlas.generate`.
-To get you started, a version of the atlas along with the output of the `generate` function can be obtained [here](https://bitbucket.org/lasermouse/ara_tools/downloads/ARA_25micron.tar.gz). 
+To get you started, a version of the atlas along with the output of the `generate` function can be obtained [from this page](http://mouse.vision/han2017). 
 There are more versions on the TissueVision Toucan share. 
 So you can download that zip file, unzip, then do:
 
@@ -47,7 +47,7 @@ We will use this structure below to make some nice plots.
 >> aratools.projectAtlas.simplePlotter(projections(1))
 ```
 
-![simpleProjection_Gray.jpg](https://bytebucket.org/lasermouse/ara_tools/wiki/images/simpleProjection_Gray.jpg?token=f16132caf8b96e8bcd32a33dd7224b28f46f1f2c&rev=f5f762c25772d45f32aa38c171da160fe11af4f1)
+<img src="https://github.com/BaselLaserMouse/ara_tools/images/simpleProjection_Gray.jpg" />
 
 You can apply random colours to the areas using the second input argument:
 
