@@ -12,4 +12,4 @@ The following four links describe how to set up the tools and use them to perfor
 
 ### Making nice plots
 
-* [Projecting the atlas and making pretty plots](https://bitbucket.org/lasermouse/ara_tools/wiki/Brain%20area%20projection%20plots)
+* [Projecting the atlas and making pretty plots](https://github.com/BaselLaserMouse/ara_tools/wiki/Brain-area-projection-plots)
