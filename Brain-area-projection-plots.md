@@ -62,7 +62,8 @@ To view the brain from the side do:
 >> aratools.projectAtlas.simplePlotter(projections(2)), axis ij 
 ```
 
-![simpleProjection_side_Gray.jpg](https://bytebucket.org/lasermouse/ara_tools/wiki/images/simpleProjection_side_Gray.jpg?token=ebfef83cbaca85b6405ad4227dc78220aebd65ed&rev=6ac5b3fac8e5a9d1c3a096d8d07bc20a745c27f4)
+<img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/simpleProjection_side_Gray.jpg" />
+
 
 ### Where the boundary data are stored and how to manipulate them
 You will note that the brain areas look a little more ragged along this axis. 
@@ -138,7 +139,8 @@ H =
      hLight: [2x2 Graphics]
 ```
 
-![highlight_VisAud.jpg](https://bytebucket.org/lasermouse/ara_tools/wiki/images/highlight_VisAud.jpg?token=95cfbc00edbb08d2771c71571236802ea61f6ce3&rev=20da2e7c89e8dd6457163e2cbfdd2c66dbadd544)
+
+<img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/highlight_VisAud.jpg" />
 
 Good, so we have two different areas highlighted but how to specify different names and change the colours?
 The function returns the handles to the plot objects so it's easy to change the colours post-hoc. 
@@ -207,8 +209,7 @@ Failed to find brain area for name Perirhinal area. Skipping
 There's a warning about the Perirhinal area because it's not visible in this projection. 
 If you do the side projection with `projections(2)`, that warning will go away.
 
-
-![vis areas](https://bytebucket.org/lasermouse/ara_tools/wiki/images/highlight_VisAreas.jpg?token=bd2e22b8e54c0ea2443b51cd31b042328358c862&rev=d7cdd73f43c2fca189e3f56ef29591d3b758c34f)
+<img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/highlight_VisAreas.jpg" />
 
 Let's make all the retrosplenial areas red. 
 First look at what the area names are that have been plotted
@@ -246,4 +247,4 @@ So to make all the retrosplenial areas red we will do:
 (ignore the warnings which you see)
 Here is the result:
 
-![red retrosplenial](https://bytebucket.org/lasermouse/ara_tools/wiki/images/highlight_redRetro.jpg?token=527381a5a66b3bdb3f8b899d42a0bf5c5a908ac4&rev=d8421c9f05cba1ed9c0fed2e513f592cf63c4cde)
+<img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/highlight_redRetro.jpg" />
