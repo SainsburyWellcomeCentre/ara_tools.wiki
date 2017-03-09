@@ -1,4 +1,4 @@
-## Setup
+
 For a full set up (warping cells, etc) you will need to do the following:
 
 1. Run the command downsampleVolumeAndData with no input arguments. This will create
