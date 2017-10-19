@@ -10,7 +10,7 @@ This is discussed further down in Example Three.
 
 The general paradigm is:
 
-1. Downsample the full resolution stitched images to the same voxel size as the ARA (`downSampleVolumeAndData`).
+1. Downsample the full resolution stitched images to the same voxel size as the ARA (`downsampleVolumeAndData`).
 2. Conduct registrations using the ARA template (average) brain and your sample (`ARAregister`)
 3. Check the registration in Fiji or [Lasagna](https://github.com/raacampbell/lasagna)
 4. Conduct further analysis on registered points according to your experiment.
