@@ -13,3 +13,22 @@ The following four links describe how to set up the tools and use them to perfor
 ### Making nice plots
 
 * [Projecting the atlas and making pretty plots](https://github.com/BaselLaserMouse/ara_tools/wiki/Brain-area-projection-plots)
+
+### Notes on orientation
+
+#### Atlas
+The atlas is a 3D matrix with the three dimensions being respectively: 
+
+* 1 = the dorso-ventral axis
+* 2 = the medio-lateral axis
+* 3 = the anterio-posterior axis
+
+Therefore:
+
+* `atlas(n,:,:)` returns a slice on the transverse plane
+* `atlas(:,n,:)` returns a slice on the sagital plane
+* `atlas(:,:,n)` returns a slice on the coronal plane
+
+#### Rois, cells and points
+
+TODO: but basically the same as the atlas.
