@@ -16,5 +16,5 @@ The downloads are mostly `nrrd` files and most of the code is expecting `mhd` fi
 original_im =  SimpleITK.ReadImage('/home/blota/Downloads/annotation_25.nrrd')
 proper_orientation = SimpleITK.PermuteAxes(original_im, [2,1,0])
 start_at_posterior = SimpleITK.Flip(proper_orientation, [False, False, True])
-SimpleITK.WriteImage(start_at_posterior, '/home/blota/Downloads/annotation_25um.mhd')
+SimpleITK.WriteImage(start_at_posterior, '/home/blota/Downloads/annotation_25.mhd')
 ```
