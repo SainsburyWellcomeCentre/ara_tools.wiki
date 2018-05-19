@@ -18,3 +18,5 @@ proper_orientation = SimpleITK.PermuteAxes(original_im, [2,1,0])
 start_at_posterior = SimpleITK.Flip(proper_orientation, [False, False, True])
 SimpleITK.WriteImage(start_at_posterior, '/home/blota/Downloads/annotation_25.mhd')
 ```
+
+Note that trying the same quickly in `Fiji` produced a `mhd` with unexpected values (one area being 312782560).
