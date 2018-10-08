@@ -56,4 +56,4 @@ If you are working with the ara2sample registration, the points will remain in t
 There isn't much code for this scenario right now.
 
 - You will now want to check the registration quality. This is possible in Fiji if you do ```File > Import > MHD/MHA```
-You can also use Lasagna or check out [Mango](http://ric.uthscsa.edu/mango/index.html).
+You can also use [Lasagna](https://github.com/raacampbell/lasagna) or check out [Mango](http://ric.uthscsa.edu/mango/index.html).
