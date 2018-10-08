@@ -5,8 +5,7 @@ For a full set up (warping cells, etc) you will need to do the following:
 a hidden preferences file in your home directory. This file is called `defaultSettings_ARAtools.yml`
 and it can be modified in a text editor. 
 2. You may need to modify the araDir setting so that it points to the directory containing the
-Allen reference brains. If you have the Toucan TV share mounted in your home directory then you won't
-have to change this setting since by default it is ```~/tvtoucan/Mrsic-Flogel/ReferenceAtlas/ARA_CCFv3/```
+Allen reference brains. It should be called `/ReferenceAtlas/ARA_CCFv3/` or similar.
 In this directory you should see:
 ```bash
 $ ls -l ~/tvtoucan/Mrsic-Flogel/ReferenceAtlas/ARA_CCFv3/
