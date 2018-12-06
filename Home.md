@@ -13,6 +13,8 @@ We use 25 microns.
 See the [README](https://github.com/BaselLaserMouse/ara_tools) for downloading the ARA template. 
 See the help of the elastix command for how to run the registration. 
 Use Fiji or [Lasagna](https://github.com/raacampbell/lasagna) to visualise the results. 
+In Fiji, use the [Orthogonal Views](https://imagej.net/Z-functions) command to explore the volume.
+
 
 
 ### Registration to the atlas and toolbox set up
