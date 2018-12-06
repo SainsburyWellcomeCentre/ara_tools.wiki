@@ -1,5 +1,11 @@
 # ARA Tools
 
+### What is ARA Tools?
+This this package was written to register traced neurons imaged with serial section microscopy to the Allen Atlas. 
+It uses Elastix for the registration. 
+The code wasn't written with flexibility in mind so likely it will need modification if you want to use it for slightly different purposes. 
+It's still worth reading through the instructions below, but if all you want to want to do is register a brain to the Allen template then all you really need to do is produce a suitable downsampled MHD file and then run the elastix command at the system command line using the parameter files [found here](https://github.com/BaselLaserMouse/ara_tools/tree/master/elastix_params)
+
 ### Registration to the atlas and toolbox set up
 This is the more detailed documentation for ARA Tools. 
 The following four links describe how to set up the tools and use them to perform registrations and determine in which brain area each point (clicked neurons or traced cells) belongs. 
