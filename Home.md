@@ -6,7 +6,7 @@ It uses Elastix for the registration.
 The code wasn't written with flexibility in mind so likely it will need modification if you want to use it for slightly different purposes. 
 
 ### Quick registration without all the extras
-It's still worth reading through the instructions below, but if all you want to want to do is register a brain to the Allen template then all you really need to do is produce a suitable downsampled MHD file and then run the elastix command at the system promtusing the parameter files [found here](https://github.com/BaselLaserMouse/ara_tools/tree/master/elastix_params).
+It's still worth reading through the instructions below, but if all you want to want to do is register a brain to the Allen template then all you really need to do is produce a suitable downsampled MHD file and then run the elastix command at the system prompt using the parameter files [found here](https://github.com/BaselLaserMouse/ara_tools/tree/master/elastix_params).
 You can use the `resampleVolume` ([found here](https://github.com/BaselLaserMouse/StitchIt/blob/master/code/utils/resampleVolume.m)) to generate the downsampled volume. 
 This should be to the same pixel size as the ARA template you are using. 
 We use 25 microns. 
