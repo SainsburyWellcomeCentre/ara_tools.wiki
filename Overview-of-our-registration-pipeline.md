@@ -27,5 +27,5 @@ To assess registration quality we overlaid the sample and template volumes as a 
 
 <img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/LasagnaRegExample.png" />
 
-We exclude samples that register poorly to the template in areas where we have annotated data. 
-
+Samples are rarely perfectly registered throughout but we only exclude samples that register poorly in areas where we have annotated data. 
+Modifying the registration parameters to allow for more non-rigid deformation tends to result in peculiar over-fitting. 
