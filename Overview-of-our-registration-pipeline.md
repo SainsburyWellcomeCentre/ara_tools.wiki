@@ -25,5 +25,7 @@ Whilst we know that the NiftyReg-based aMAP performs [at least as well as human 
 
 To assess registration quality we overlaid the sample and template volumes as a red/green overlay and explored the volume using three linked orthogonal views:
 
+<img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/LasagnaRegExample.png" />
+
 We exclude samples that register poorly to the template in areas where we have annotated data. 
 
