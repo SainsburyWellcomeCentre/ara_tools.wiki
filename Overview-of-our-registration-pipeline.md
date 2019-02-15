@@ -20,7 +20,7 @@ The registration commands are trivial but are nevertheless automated using our M
 Registration accuracy must always be confirmed visually. 
 Whilst we know that the NiftyReg-based aMAP performs [at least as well as human raters](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4941048/) in a brain segmentation task, there remains no way of ensuring that any given registration is of adequate quality. 
 
-To assess registration quality we overlaid the sample and template volumes as a red/green overlay and explored the volume using three linked orthogonal views:
+To assess registration quality we overlaid the sample and template volumes as a red/green overlay and explored the volume using three linked orthogonal views in [Lasagna](https://github.com/raacampbell/lasagna):
 
 <img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/LasagnaRegExample.png" />
 
