@@ -4,6 +4,7 @@
 This this package was written to register traced neurons imaged with serial section microscopy to the Allen Atlas. 
 It uses Elastix for the registration. 
 The code wasn't written with flexibility in mind so likely it will need modification if you want to use it for slightly different purposes. 
+For an overview [see here](https://github.com/BaselLaserMouse/ara_tools/wiki/Overview-of-our-registration-pipeline).
 
 ### Quick registration without all the extras
 It's still worth reading through the instructions below, but if all you want to want to do is register a brain to the Allen template then all you really need to do is produce a suitable downsampled MHD file and then run the elastix command at the system prompt using the parameter files [found here](https://github.com/BaselLaserMouse/ara_tools/tree/master/elastix_params).
