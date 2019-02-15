@@ -24,5 +24,6 @@ To assess registration quality we overlaid the sample and template volumes as a 
 
 <img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/LasagnaRegExample.png" />
 
-Samples are rarely perfectly registered throughout but we only exclude samples that register poorly in areas where we have annotated data. 
+Registration is rarely perfect throughout but we only exclude samples that register poorly in areas where we have annotated data. 
 Modifying the registration parameters to allow for more non-rigid deformation tends to result in peculiar over-fitting. 
+Brains that are damaged or very deformed can never be perfectly registered to the template. 
