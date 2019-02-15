@@ -13,7 +13,7 @@ Shown below from left to right are: before registration, after affine, after aff
 The Sample→Atlas registration produces the transform parameters that go _from_ the Allen template _to_ the sample. 
 To register annotated points to the Allen template we therefore calculate the inverse of this transform. 
 
-The registration commands are trivial but are nevertheless automated using our MATLAB tool [ARAregister](https://github.com/BaselLaserMouse/ara_tools/wiki/Example-1-basic-registering). The Margrie lab have a similar tool, [aMAP](https://github.com/SainsburyWellcomeCentre/aMAP/wiki), which performs equivalent operations using [NiftyReg](http://cmictig.cs.ucl.ac.uk/wiki/index.php/NiftyReg) instead of Elastix. 
+The registration commands are trivial but are nevertheless automated using our MATLAB tool, [ARAregister](https://github.com/BaselLaserMouse/ara_tools/wiki/Example-1-basic-registering). The Margrie lab have a similar tool, [aMAP](https://github.com/SainsburyWellcomeCentre/aMAP/wiki), which performs equivalent operations using [NiftyReg](http://cmictig.cs.ucl.ac.uk/wiki/index.php/NiftyReg) instead of Elastix. 
 
  
 ### Step Two: check registration accuracy
