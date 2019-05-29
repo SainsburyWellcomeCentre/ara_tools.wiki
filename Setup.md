@@ -44,6 +44,11 @@ original ARA.
 
 
 ## Directory structure
+The following is relevant if you have traces or cells you want to register to the atlas. 
+These are known "sparse data". 
+The toolbox was written with traced neurons in mind and a lot of stuff is rather hard-coded with that mind, unfortunately. 
+If you have no sparse data, then you can ignore this bit. 
+
 You will need your data arranged in a standard manner for the code to work. 
 Put traced neurons or clicked cells in ```EXP_ROOT/sparsedata```. This directory should contain either one .mat file corresponding to a traced neuron or one .yml corresponding to clicked cells. 
 Any backups of those data should be in ```EXP_ROOT/sparsedata/bak```. 
