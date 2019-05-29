@@ -4,11 +4,11 @@ For a full set up (warping cells, etc) you will need to do the following:
 1. Run the command downsampleVolumeAndData with no input arguments. This will create
 a hidden preferences file in your home directory. This file is called `defaultSettings_ARAtools.yml`
 and it can be modified in a text editor. 
-2. You may need to modify the araDir setting so that it points to the directory containing the
-Allen reference brains. It should be called `/ReferenceAtlas/ARA_CCFv3/` or similar.
-In this directory you should see:
+2. You will need to modify the araDir setting so that it points to the directory containing the
+Allen reference brains. Say your directory is called `/ReferenceAtlas/ARA_CCFv3/`, it should contain within it sub-directories with the reference atlas in different formats. (You can download the [25 micron MHD format here](
+https://www.dropbox.com/s/pv2naye1laqmr97/ARA_25_micron_mhd.zip?dl=0))
 ```bash
-$ ls -l ~/tvtoucan/Mrsic-Flogel/ReferenceAtlas/ARA_CCFv3/
+$ ls -l ~/lab_server/Mrsic-Flogel/ReferenceAtlas/ARA_CCFv3/
 total 150664
 drwxr-xr-x 1 rob rob       106 Sep  9 17:05 ARA_10_micron_mhd
 drwxr-xr-x 1 rob rob        68 Sep  2 11:05 ARA_10_micron_nrrd
@@ -18,7 +18,7 @@ drwxr-xr-x 1 rob rob        92 Sep 24 12:05 ARA_25_micron_nrrd
 
 In those directories you will see something like this:
 ```bash
-$ ls -l ~/tvoucan/Data/Mrsic-Flogel/ReferenceAtlas/ARA_CCFv3/ARA_25_micron_mhd/
+$ ls -l ~/lab_server/Data/Mrsic-Flogel/ReferenceAtlas/ARA_CCFv3/ARA_25_micron_mhd/
 total 452500
 -rwxrwxrwx 1 rob rob     23224 Nov 13  2015 areaNames.mat
 -rwxrwxrwx 1 rob rob       168 Sep  9  2015 atlas.mhd
@@ -34,7 +34,7 @@ drwxrwxrwx 2 rob rob         0 Jun  6 23:21 outlines
 
 The atlas and template volumes are in the files with the extensions mhd and raw. 
 The mhd file is a text file that describes the data in the raw file, which is the binary. 
-The atlas.mhd file is the original ARA. If you see an atlas_smooth_1.mhd, that is a smoothed
+The `atlas.mhd` file is the original ARA. If you see an `atlas_smooth_1.mhd`, that is a smoothed
 version of the atlas to get rid of some weird high-frequency artifacts that occur from one coronal 
 section to the next. The smoothed version was made in-house and we suggest using it in place of the 
 original ARA. 
