@@ -52,4 +52,4 @@ Therefore:
 TODO: but basically the same as the atlas.
 
 ### FAQ
-FAQ
+[FAQ](FAQ)
