@@ -50,3 +50,6 @@ Therefore:
 #### Rois, cells and points
 
 TODO: but basically the same as the atlas.
+
+### FAQ
+FAQ
