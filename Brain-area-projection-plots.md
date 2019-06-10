@@ -248,3 +248,7 @@ So to make all the retrosplenial areas red we will do:
 Here is the result:
 
 <img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/highlight_redRetro.jpg" />
+
+
+## More plots
+See `ara_tools.cutAtlas` for taking sections through the atlas
