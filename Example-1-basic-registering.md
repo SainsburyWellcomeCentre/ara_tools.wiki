@@ -30,8 +30,7 @@ you may run: ```downsampleVolumeAndData(2,25)``` to have it downsample only the 
 You can also give the path to a clicked cell .yml file and the above should work. See also ```refreshAllSparsePoints```
 
 - Check that the above worked by visualising the neuron tree overlaid onto the sample brain. 
-You can do this with [lasagna](https://github.com/raacampbell/lasagna) if you can face the annoyance of setting it up (sorry)
-or are running on an analysis machine in the Mrsic-Flogel lab, where it's already set up.
+You can do this with [lasagna](https://github.com/raacampbell/lasagna).
 ```bash
 $ cd  /mnt/data/TissueCyte/YunYun_SingleCells/YH121_150709/downsampled
 $ lasagna -im dsYH121_25_25_02.mhd -T YH121_150712_150923_tree_01.csv
