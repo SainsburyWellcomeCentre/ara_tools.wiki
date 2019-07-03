@@ -1,9 +1,9 @@
 # ARA Tools
 
 ### What is ARA Tools?
-This this package was written to register traced neurons imaged with serial section microscopy to the Allen Atlas. 
+This this package was originally written to register traced neurons imaged with serial section microscopy to the Allen Atlas. 
 It uses Elastix for the registration. 
-The code wasn't written with flexibility in mind so likely it will need modification if you want to use it for slightly different purposes. 
+The code wasn't written with flexibility in mind and is currently being re-organised to remedy this. 
 For an overview [see here](https://github.com/BaselLaserMouse/ara_tools/wiki/Overview-of-our-registration-pipeline).
 
 ### Quick registration without all the extras
