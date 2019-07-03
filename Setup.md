@@ -2,7 +2,7 @@
 For a full set up (warping cells, etc) you will need to do the following:
 
 1. Run the command downsampleVolumeAndData with no input arguments. This will create
-a hidden preferences file in your home directory. This file is called `defaultSettings_ARAtools.yml`
+a hidden preferences file in your home directory. This file is called `.defaultSettings_ARAtools.yml`
 and it can be modified in a text editor. 
 2. You will need to modify the araDir setting so that it points to the directory containing the
 Allen reference brains. Say your directory is called `/ReferenceAtlas/ARA_CCFv3/`, it should contain within it sub-directories with the reference atlas in different formats. (You can download the [25 micron MHD format here](
