@@ -44,6 +44,9 @@ original ARA.
 
 
 ## Directory structure
+The following instructions are **only** relevant if you are trying to work with traced cell data from Han 2017. 
+In this case you will probably also want to work with the [final legacy commit](https://github.com/SainsburyWellcomeCentre/ara_tools/releases/tag/finalLegacyCommit) of this repo. 
+All other users can ignore the instructions below. 
 The following is relevant if you have traces or cells you want to register to the atlas. 
 These are known "sparse data". 
 The toolbox was written with traced neurons in mind and a lot of stuff is rather hard-coded with that mind, unfortunately. 
