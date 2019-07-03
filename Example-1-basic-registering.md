@@ -74,8 +74,7 @@ to transform the sparse points.
 If you are working with the ara2sample registration, the points will remain in the sample space because you will transform the Atlas volume instead. 
 There isn't much code for this scenario right now.
 
-- You will now want to check the registration quality. This is possible in Fiji if you do ```File > Import > MHD/MHA```
-You can also use [Lasagna](https://github.com/raacampbell/lasagna) or check out [Mango](http://ric.uthscsa.edu/mango/index.html).
+- You will now want to check the registration quality in Lasagna or Fiji.
 
 ### If you already have the image registration
 If you already have the images registered, you can register the sparse points alone by running `invertExportedSparseFiles`.
