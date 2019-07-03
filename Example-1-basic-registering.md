@@ -43,15 +43,14 @@ The downsampled data directory now contains some electrode track files which wer
 ```
 >> ls -l downsampledStacks_25/
 total 477808
--rw-r--r--@ 1 rob  _lpoperator        129  3 Jul 13:59 downsampleData_log.txt
--rw-rw----@ 1 rob  _lpoperator  122293592 18 Jun 09:23 dsAL015_190617_122619_25_25_02.tif
--rw-rw----@ 1 rob  _lpoperator        267 18 Jun 09:23 dsAL015_190617_122619_25_25_02.txt
--rw-rw----@ 1 rob  _lpoperator  122293592 18 Jun 09:24 dsAL015_190617_122619_25_25_03.tif
--rw-rw----@ 1 rob  _lpoperator        267 18 Jun 09:24 dsAL015_190617_122619_25_25_03.txt
--rw-r--r--@ 1 rob  _lpoperator      11073  3 Jul 13:59 track_01_fit.csv
--rw-r--r--@ 1 rob  _lpoperator      11707  3 Jul 13:59 track_02_fit.csv
--rw-r--r--@ 1 rob  _lpoperator      10780  3 Jul 13:59 track_03_fit.csv
-
+ downsampleData_log.txt
+ dsAL015_190617_122619_25_25_02.tif
+ dsAL015_190617_122619_25_25_02.txt
+ dsAL015_190617_122619_25_25_03.tif
+ dsAL015_190617_122619_25_25_03.txt
+ track_01_fit.csv
+ track_02_fit.csv
+ track_03_fit.csv
 ```
 
 - If you wish, check that the above worked by visualising the sparse data overlaid onto the sample brain using Lasagna.
