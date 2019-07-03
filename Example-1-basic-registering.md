@@ -76,3 +76,6 @@ There isn't much code for this scenario right now.
 
 - You will now want to check the registration quality. This is possible in Fiji if you do ```File > Import > MHD/MHA```
 You can also use [Lasagna](https://github.com/raacampbell/lasagna) or check out [Mango](http://ric.uthscsa.edu/mango/index.html).
+
+### If you already have the image registration
+If you already have the images registered, you can register the sparse points alone by running `invertExportedSparseFiles`.
