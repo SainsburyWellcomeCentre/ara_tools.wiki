@@ -1,5 +1,8 @@
 ## Usage example two: determining location of sparse points in the ARA
 
+** NOTE ** the following is partly legacy information and will be revised. 
+Please see `help pointsInARA` for a basic example of extracting brain area from a sparse data set.
+
 Here we will determine the location (the brain area) of each clicked point in the ARA. 
 In this case we are working with nodes in a traced neurite tree, but it could equally be cell body locations. 
 
@@ -15,7 +18,7 @@ Please choose one:
 2. atlas_smooth_1.mhd
 ? 1
 Using atlas.mhd
-Loading ~/tvtoucan/Mrsic-Flogel/ReferenceAtlas/ARA_CCFv3/ARA_25_micron_mhd/atlas.mhd
+Loading ~/data_path/Mrsic-Flogel/ReferenceAtlas/ARA_CCFv3/ARA_25_micron_mhd/atlas.mhd
 Placing atlas in variable LOADED_ARA in base workspace
 ```
 
