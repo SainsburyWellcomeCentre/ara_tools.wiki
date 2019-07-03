@@ -10,31 +10,52 @@ This is discussed further down in Example Three.
 
 The general paradigm is:
 
-1. Downsample the full resolution stitched images to the same voxel size as the ARA (`downsampleVolumeAndData`).
+1. Downsample the full resolution stitched images to the same voxel size as the ARA.
 2. Conduct registrations using the ARA template (average) brain and your sample (`ARAregister`)
 3. Check the registration in Fiji or [Lasagna](https://github.com/raacampbell/lasagna)
 4. Conduct further analysis on registered points according to your experiment.
 
 Note that you can not register the full resolution images to the ARA space.
 
+
+### Before you start
+This guide assumes you have your data assembled using [StitchIt](https://github.com/SainsburyWellcomeCentre/StitchIt). 
+All operations conducted in MATLAB require the current directory to be the sample root directory.
+Within this directory you should have a sub-directory containing the brain volume downsampled to the same voxel size as the Allen Atlas. 
+StitchIt automatically produces this when acquisitions end using the [downsampleAllChannels](https://github.com/SainsburyWellcomeCentre/StitchIt/blob/master/code/stitchedStackManipulation/downsampleAllChannels.m) command. 
+If you have annotations, such as electrode tracks, cell locations or neurite trees, those should be located in a sub-directory called `sparsedata`. 
+Data in this directory should be files containing coordinates of features of interest in the full size (not downsampled) data.
+`ARA_tools` expects sparse data to be csv files where each line is a different location. 
+The final three columns of each line should be `z plane`, `x coordinate in coronal plane`, `y coordinate in coronal plane`. 
+You can have as many columns as you like, so long as the last three are as above. 
+If you [traced features in Lasagna](https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Use-case:-tracing-electrode-tracks) and saved a CSV file, then the format is correct for `ARA_tools`. 
+
+
 ### Detailed instructions 
-- Change to the data directory and downsample the brain and traced neurons to 25 micron voxels
+- Change to the data directory and rescale the sparse data to the ARA voxel size:
 in MATLAB: 
 ```MATLAB
->> cd  /mnt/data/TissueCyte/YunYun_SingleCells/YH121_150709/
->> downsampleVolumeAndData(2,25,'sparsedata/YH121_150712_150923.mat')
+>> aratools.rescaleAllSparsePoints     
+Down-sampling by 5.556 in x/y and 1.250 in z
+Downsampling finished. Wrote log to downsampleData_log.txt
 ```
-The first time the function is run, it will create the resampled volume if possible. If the resampled volume
-is already found, it is not over-written unless the user asks for it (```help downsampleVolumeAndData```). Furthermore,
-you may run: ```downsampleVolumeAndData(2,25)``` to have it downsample only the volume and not the raw data. 
-You can also give the path to a clicked cell .yml file and the above should work. See also ```refreshAllSparsePoints```
+The downsampled data directory now contains some electrode track files which weren't there before:
+```
+>> ls -l downsampledStacks_25/
+total 477808
+-rw-r--r--@ 1 rob  _lpoperator        129  3 Jul 13:59 downsampleData_log.txt
+-rw-rw----@ 1 rob  _lpoperator  122293592 18 Jun 09:23 dsAL015_190617_122619_25_25_02.tif
+-rw-rw----@ 1 rob  _lpoperator        267 18 Jun 09:23 dsAL015_190617_122619_25_25_02.txt
+-rw-rw----@ 1 rob  _lpoperator  122293592 18 Jun 09:24 dsAL015_190617_122619_25_25_03.tif
+-rw-rw----@ 1 rob  _lpoperator        267 18 Jun 09:24 dsAL015_190617_122619_25_25_03.txt
+-rw-r--r--@ 1 rob  _lpoperator      11073  3 Jul 13:59 track_01_fit.csv
+-rw-r--r--@ 1 rob  _lpoperator      11707  3 Jul 13:59 track_02_fit.csv
+-rw-r--r--@ 1 rob  _lpoperator      10780  3 Jul 13:59 track_03_fit.csv
 
-- Check that the above worked by visualising the neuron tree overlaid onto the sample brain. 
-You can do this with [lasagna](https://github.com/raacampbell/lasagna).
-```bash
-$ cd  /mnt/data/TissueCyte/YunYun_SingleCells/YH121_150709/downsampled
-$ lasagna -im dsYH121_25_25_02.mhd -T YH121_150712_150923_tree_01.csv
 ```
+
+- If you wish, check that the above worked by visualising the sparse data overlaid onto the sample brain using Lasagna.
+
 
 - Conduct image registrations. 
 You can now use the ```ARAregister``` function to register: a) the ARA *to* the sample; 
