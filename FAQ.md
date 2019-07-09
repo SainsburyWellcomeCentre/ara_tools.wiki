@@ -20,4 +20,5 @@ e.g.
 ```
 $ elastix -m myMovingImage.mhd -f myFixedImage.mhd -p 01_ARA_affine.txt 02_ARA_bspline.txt -out ./
 ```
-You could try using TIFFs. If that doesn't work, convert to mhd with `mhd_write` in MATLAB.
+You could try using TIFFs. If that doesn't work, convert to mhd with `mhd_write` in MATLAB. 
+Fiji also might have a converter.
