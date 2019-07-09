@@ -8,7 +8,7 @@
 ./TransformParameters.0.txt`
   3) That will produce a deformed atlas in the directory you made.
 
-**Q** _`ARAregister` doesn't quite do what I want. e.g. I'd like to register the Allen template to an MRI atlas. How do I do that?
+**Q** _`ARAregister` doesn't quite do what I want. e.g. I'd like to register the Allen template to an MRI atlas. How do I do that?_
 
 **A** Your best bet is to use [Elastix](https://github.com/SuperElastix/elastix/) directly.
 Either [from the system command line](https://github.com/SuperElastix/elastix/wiki) or via [MelastiX](https://github.com/raacampbell/) (which is what ARA_tools does). 
