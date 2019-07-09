@@ -14,3 +14,10 @@
 Either [from the system command line](https://github.com/SuperElastix/elastix/wiki) or via [MelastiX](https://github.com/raacampbell/) (which is what ARA_tools does). 
 You can also check out [SuperElastix](https://github.com/SuperElastix/SuperElastix-Documentation) if you want to try doing this in Python. 
 There are different registration suites too, but those are beyond the scope of this FAQ. 
+e.g.
+
+
+```
+$ elastix -m myMovingImage.mhd -f myFixedImage.mhd -p 01_ARA_affine.txt 02_ARA_bspline.txt -out ./
+```
+You could try using TIFFs. If that doesn't work, convert to mhd with `mhd_write` in MATLAB.
