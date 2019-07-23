@@ -3,10 +3,11 @@
 **Q** _The registration of the atlas to the sample (ARA2sample) contains the template brain in the sample space. How do I get the atlas volume into the sample space?_
 
 **A** The easiest way to do this is as follows:
-  1) Go to the ARA2sample directory and make a new directory called atlas_reg (or whatever).
-  2) Run: `transformix -in /path/to/atlas.mhd -out ./atlas_reg  -tp
-./TransformParameters.0.txt`
-  3) That will produce a deformed atlas in the directory you made.
+  1) Go to the ARA2sample directory and make a new directory called `atlas_reg` (or whatever).
+  2) Copy the `TransformParameters.X.txt` files (where X is a number, there might be more than one) in the `atlas_reg` folder and `cd` to it
+  3) Edit each of the `TransformParameters.X.txt` and change `(FinalBSplineInterpolationOrder 3)` to `(FinalBSplineInterpolationOrder 0)`
+  4) Run: `transformix -in /path/to/atlas.mhd -out .  -tp ./TransformParameters.X.txt` where X is the maximum value you have
+  5) That will produce a deformed atlas in the directory you made, with some caveat ([see issue](https://github.com/SuperElastix/SimpleElastix/issues/205)).
 
 **Q** _`ARAregister` doesn't quite do what I want. e.g. I'd like to register the Allen template to an MRI atlas. How do I do that?_
 
