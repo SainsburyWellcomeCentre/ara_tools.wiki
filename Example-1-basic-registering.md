@@ -77,4 +77,4 @@ There isn't much code for this scenario right now.
 - You will now want to check the registration quality in Lasagna or Fiji.
 
 ### If you already have the image registration
-If you already have the images registered, you can register the sparse points alone by running `invertExportedSparseFiles`.
+If you already have the images registered, you can register the sparse points alone by running `aratools.rescaleAllSparsePoints` then `invertExportedSparseFiles`.
