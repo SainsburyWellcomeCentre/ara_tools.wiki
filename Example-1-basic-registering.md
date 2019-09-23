@@ -86,3 +86,33 @@ In red is the ARA template brain.
 In green is a sample brain that has an electrode track marked by DiI.
 There is some damage to the brain and the registration isn't great.
 The track (blue points) was traced in Lasagna and then registered into the ARA space as described above.
+
+### Which brain areas are the sparse in?
+To return the list of brain areas through which the probe above traveled we can do:
+```
+>> myTrack='downsampledStacks_25/sample2ARA/electrode_track_fit.csv';
+>> P=pointsInARA(myTrack)
+P = 
+  struct with fields:
+             pointsFname: 'downsampledStacks_25/sample2ARA/electrode_track_fit.csv'
+           pointsDataArg: []
+               voxelSize: '25'
+                   atlas: [1x1 struct]
+           rawSparseData: [304x3 double]
+    rawSparseDataColumns: [3 2 1]
+                   notes: ''
+             pointsInARA: [1x1 struct]
+>> structureID2name(unique(P.pointsInARA.rawSparseData.ARAindex))'
+ans =
+  9x1 cell array
+    {'Primary visual area, layer 6a'}
+    {'Field CA1'                    }
+    {'dorsal hippocampal commissure'}
+    {'alveus'                       }
+    {'Subiculum'                    }
+    {'Primary visual area, layer 4' }
+    {'corpus callosum'              }
+    {'Primary visual area, layer 5' }
+    {'fiber tracts'                 }
+
+```
