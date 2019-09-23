@@ -85,4 +85,4 @@ With the brain registered and the sparse points registered it possible to make i
 In red is the ARA template brain.
 In green is a sample brain that has an electrode track marked by DiI.
 There is some damage to the brain and the registration isn't great.
-The track (blue points) was traced in Lasagna registered into the ARA space.
+The track (blue points) was traced in Lasagna and then registered into the ARA space as described above.
