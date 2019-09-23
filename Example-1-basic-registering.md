@@ -90,6 +90,7 @@ The track (blue points) was traced in Lasagna and then registered into the ARA s
 ### Which brain areas are the sparse in?
 To return the list of brain areas through which the probe above traveled we can do:
 ```
+>> aratools.cacheAtlasToWorkSpace(25); % May not be needed if already done
 >> myTrack='downsampledStacks_25/sample2ARA/electrode_track_fit.csv';
 >> P=pointsInARA(myTrack)
 P = 
