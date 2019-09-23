@@ -78,3 +78,11 @@ There isn't much code for this scenario right now.
 
 ### If you already have the image registration
 If you already have the images registered, you can register the sparse points alone by running `aratools.rescaleAllSparsePoints` then `invertExportedSparseFiles`.
+
+With the brain registered and the sparse points registered it possible to make images like this in Lasagna.
+<img src="https://github.com/BaselLaserMouse/ara_tools/wiki/images/RegisteredBrainWithElectrodeTrack.png" />
+
+In red is the ARA template brain.
+In green is a sample brain that has an electrode track marked by DiI.
+There is some damage to the brain and the registration isn't great.
+The track (blue points) was traced in Lasagna registered into the ARA space.
