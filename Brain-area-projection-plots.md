@@ -251,4 +251,4 @@ Here is the result:
 
 
 ## More plots
-See `ara_tools.cutAtlas` for taking sections through the atlas.
+See `aratools.projectAtlas.cutAtlas` for taking sections through the atlas.
