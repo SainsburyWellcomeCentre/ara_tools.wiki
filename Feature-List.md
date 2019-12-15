@@ -1,5 +1,6 @@
 ## Registration
-* Automatically finds ARA template from a location defined in a settings file ([aratools.rescaleAllSparsePoints] (https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/%2Baratools/rescaleAllSparsePoints.m)).
+* Automatically finds ARA template from a location defined in a settings file 
+([aratools.rescaleAllSparsePoints](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/%2Baratools/rescaleAllSparsePoints.m)).
 * Re-scale the coordinates ("sparse points") of somata, electrode tracks, traced neurons, etc, to the ARA .
 * Register of ARA to Sample ([ARAregister](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/atlas_utils/ARAregister.m)).
 * Register Sample to ARA ([ARAregister](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/atlas_utils/ARAregister.m)).
