@@ -8,6 +8,7 @@ The user therefore can run the whole thing with just one command.
 * Register Sample to ARA ([ARAregister](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/atlas_utils/ARAregister.m)).
 * Calculate the inverse of Sample to ARA and use this transform sparse points into ARA space ([ARAregister](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/atlas_utils/ARAregister.m)). The transform along can be done by [invertExportedSparseFiles](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/atlas_utils/invertExportedSparseFiles.m)/
 * [atlasInSampleSpace](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/atlas_utils/atlasInSampleSpace.m) returns the ARA index image transformed into the sample space.
+* ARAregister writes a log file to the registration directory to indicate which channel was registered (more log information is now needed). 
  
 
 ## Visualisation/Analysis
