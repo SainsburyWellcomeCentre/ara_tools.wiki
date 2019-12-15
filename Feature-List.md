@@ -1,4 +1,6 @@
 ## Registration
+The bulk of the code in the registration functions is error checking, house-keeping, etc, to automatically find what to register and place it in the correct directory. 
+The user therefore can run the whole thing with just one command.
 * Automatically finds ARA template from a location defined in a settings file 
 ([aratools.rescaleAllSparsePoints](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/%2Baratools/rescaleAllSparsePoints.m)).
 * Re-scale the coordinates ("sparse points") of somata, electrode tracks, traced neurons, etc, to the ARA .
