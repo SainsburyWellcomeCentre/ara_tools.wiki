@@ -13,8 +13,8 @@ The user therefore can run the whole thing with just one command.
 
 ## Visualisation/Analysis
 * [pointsInARA](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/data_points_utils/pointsInARA.m) returns the brain area associated with each sparse point. This produces a somewhat over-complicated data structure. 
-* [Finding borders of areas in ARA](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/%2Baratools/%2BprojectAtlas/createBoundaries.m).
-* Various functions for [visualising ARA borders](https://github.com/SainsburyWellcomeCentre/ara_tools/wiki/Brain-area-projection-plots).
+* Function to [find borders of areas in ARA](https://github.com/SainsburyWellcomeCentre/ara_tools/blob/master/code/%2Baratools/%2BprojectAtlas/createBoundaries.m) and save to disk as vectors. 
+* Then various functions for [visualising ARA borders](https://github.com/SainsburyWellcomeCentre/ara_tools/wiki/Brain-area-projection-plots) based on the above. 
 
 ## Legacy/Specific to Han single-cell paper
 * Automatic processing of all traced cells via an [analysis_log.csv](https://github.com/SainsburyWellcomeCentre/ara_tools/wiki/Setup) file.
