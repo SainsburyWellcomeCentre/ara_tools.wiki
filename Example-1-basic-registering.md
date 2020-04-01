@@ -52,7 +52,7 @@ total 477808
  track_02_fit.csv
  track_03_fit.csv
 ```
-**NOTE: ** There were changes to `ARAtools` on 1st April 2020 that slightly alter they above directory layout. This hasn't been tested with sparse points (see [Issue 21]( https://github.com/SainsburyWellcomeCentre/ara_tools/issues/21)). If you have problems, reply to that issue. Please also see the changelog. 
+**NOTE:** There were changes to `ARAtools` on 1st April 2020 that slightly alter they above directory layout. This hasn't been tested with sparse points (see [Issue 21]( https://github.com/SainsburyWellcomeCentre/ara_tools/issues/21)). If you have problems, reply to that issue. Please also see the changelog. 
 
 - If you wish, check that the above worked by visualising the sparse data overlaid onto the sample brain using Lasagna.
 
