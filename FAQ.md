@@ -49,7 +49,7 @@ $ transformix -in dsFM_mar156_200127_105908_25_25_03.tif -out sample2ARA_ch3/ -t
 
 * Look at the result of the affine transform. Does it look plausible or is it really far off?
 * Do you have a very large quantity of fluorescent labelling in the image you are trying to register? Can you use a background channel instead?
-* Try heavily median filtering the sample image (there is an option to do this currently [Jan 2020] in `dev` branch).
+* Try heavily median filtering the sample image (there is an option introduced on 1st April 2020 to do this).
 * Look at the histogram of the sample image. An offset from zero probably doesn't matter but if you have a really huge range of values and it's very, very, skewed it might matter. e.g. if 99% of values are under 1k gray values but you have a handful over 10k or 20k then try re-scaling the histogram so that the range goes from 0 to 1000. 
 * Alternatively, if your histogram occupies a very tiny range of values you could try expanding it. 
 * Do the above image manipulations in MATLAB. Fiji does some weird things when saving images which Elastix does not like. Use `aratools.loadTiffStack` and `aratools.save3Dtiff`. 
