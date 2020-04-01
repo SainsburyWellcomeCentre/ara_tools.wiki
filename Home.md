@@ -8,9 +8,11 @@ For an overview [see here](https://github.com/BaselLaserMouse/ara_tools/wiki/Ove
 
 ### Quick registration without all the extras
 It's still worth reading through the instructions below, but if all you want to want to do is register a brain to the Allen template then all you really need to do is produce a suitable downsampled file and then run the elastix command at the system prompt using the parameter files [found here](https://github.com/SainsburyWellcomeCentre/ara_tools/tree/master/elastix_params).
-You can use the `downsampleAllChannels` ([found here](https://github.com/SainsburyWellcomeCentre/StitchIt/blob/master/code/stitchedStackManipulation/downsampleAllChannels.m)) to generate the downsampled volume. 
-This should be to the same pixel size as the ARA template you are using. 
-We use 25 microns. 
+You can use the `downsampleAllChannels` ([found here](https://github.com/SainsburyWellcomeCentre/StitchIt/blob/master/code/stitchedStackManipulation/downsampleAllChannels.m)) to generate the downsampled volumes. 
+That command will produce a range of downsampled stacks with different voxel sizes. 
+You can choose which voxel size to use by editing the settings file in `~/.defaultSettings_ARAtools.yml`. 
+You will need an atlas of the same voxel size as the sample.
+We use 25 microns for most things. 
 See the [README](https://github.com/SainsburyWellcomeCentre/ara_tools/wiki/Find-the-ARA) for downloading the ARA template. 
 See the help of the elastix command for how to run the registration. 
 Use Fiji or [Lasagna](https://github.com/raacampbell/lasagna) to visualise the results. 
