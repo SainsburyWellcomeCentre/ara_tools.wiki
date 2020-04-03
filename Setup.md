@@ -5,8 +5,8 @@ For a full set up (warping cells, etc) you will need to do the following:
 a hidden preferences file in your home directory. This file is called `.defaultSettings_ARAtools.yml`
 and it can be modified in a text editor. Use double quotes around path names on Windows or the yaml reader will get grumpy with the colon in the path.  
 2. You will need to modify the araDir setting so that it points to the directory containing the
-Allen reference brains. Say your directory is called `/ReferenceAtlas/ARA_CCFv3/`, it should contain within it sub-directories with the reference atlas in different formats. (You can download the [25 micron MHD format here](
-https://www.dropbox.com/s/pv2naye1laqmr97/ARA_25_micron_mhd.tar.gz?dl=1))
+Allen reference brains. Say your directory is called `/ReferenceAtlas/ARA_CCFv3/`, it should contain within it sub-directories with the reference atlas in different formats or sizes. (You can download the [25 micron MHD and TIFF format here](
+https://www.dropbox.com/s/53oadak94h9y4za/ara_25_micron.tar.gz?dl=1))
 ```bash
 $ ls -l ~/lab_server/Mrsic-Flogel/ReferenceAtlas/ARA_CCFv3/
 total 150664
