@@ -81,9 +81,45 @@ A sample session (registering the 25 micron atlas) looks like this:
 Running registration on volume ds_SL_1068975_200709_180100_25_25_ch03_green.tif
 
 Loading image volumes...
+Blah, blah, ...
+'action'
+
+
+Completed at: 2020-07-10_14-12-15
+
+Finished
+
 ```
 
-There will be a load more text on the screen.
+Now register the other channel and keep the results in a new directory whilst retaining the original registration:
+
+```
+% Running with no input arguments now does nothing apart from show what options are available:
+>> ARAregister
+
+Found the following existing registration directories:
+/Volumes/data/SL_1068975/registration/reg_01__2020_07_10_a
+
+Doing nothing!
+If you wish, you may re-run ARAregister using the 'action' parameter to do one of the following:
+1. DELETE existing registrations and replace all with a NEW one.
+2. KEEP existing registrations but ADD a new one.
+3. TIDY by DELETING all registrations apart from a named one.
+
+% So we use the correct input arg to add a new registration:
+>> ARAregister('action','keep')
+Registering into new directory /Volumes/data/SL_1068975/registration/reg_02__2020_07_10_b
+
+ Which volume do you want to use for registration?
+1. ds_SL_1068975_200709_180100_25_25_ch03_green.tif
+2. ds_SL_1068975_200709_180100_25_25_ch04_blue.tif
+[1 .. 2]? 2
+
+Running registration on volume ds_SL_1068975_200709_180100_25_25_ch04_blue.tif
+
+Loading image volumes...Analysis carried out: 2020-07-10_14-15-19
+...
+```
 
 
 Remember that you're executing all these commands from the experiment root directory. 
