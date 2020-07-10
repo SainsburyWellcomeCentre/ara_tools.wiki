@@ -58,13 +58,34 @@ total 477808
 
 
 - Conduct image registrations. 
-You can now use the ```ARAregister``` function to register: a) the ARA *to* the sample; 
-b) the sample *to* the ARA; c) the inverse transform of the sample to ARA; d) use (c) to 
-transform the sparse data (neurite tree) to the ARA space. To do all that, simply run:
+You can now use the ```ARAregister``` function to register: 
+
+a. the ARA *to* the sample; 
+b. the sample *to* the ARA; 
+c. the inverse transform of the sample to ARA; 
+d. use (c) to transform the sparse data (e.g. cells or neurite trees) to the ARA space. To do all that, simply run:
 
 ```MATLAB
 >> ARAregister
 ```
+
+A sample session (registering the 25 micron atlas) looks like this:
+```
+>> ARAregister          
+
+ Which volume do you want to use for registration?
+1. ds_SL_1068975_200709_180100_25_25_ch03_green.tif
+2. ds_SL_1068975_200709_180100_25_25_ch04_blue.tif
+[1 .. 2]? 1
+
+Running registration on volume ds_SL_1068975_200709_180100_25_25_ch03_green.tif
+
+Loading image volumes...
+```
+
+There will be a load more text on the screen.
+
+
 Remember that you're executing all these commands from the experiment root directory. 
 If you want to run a sub-set of those registrations see ```help ARAregister``` 
 ARAregister produces a directory called ```downsampled``` in your experiment root directory. 
